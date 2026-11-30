@@ -1,61 +1,62 @@
 // ============================================================
 // ASD TENNISTAVOLO CORBETTA - script del sito
-// Il file è caricato con "defer": parte dopo che la pagina è pronta.
 // ============================================================
-
 
 // ---------- MENU MOBILE ----------
 const mobileBtn = document.getElementById('mobile-menu-btn');
 const mobileMenu = document.getElementById('mobile-menu');
 
-mobileBtn.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
-});
+if (mobileBtn && mobileMenu) {
+    mobileBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
 
-// Chiude il menu quando si clicca su una voce
-document.querySelectorAll('.mobile-link').forEach(link => {
-    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-});
-
-
-// ---------- TAB QUOTE (semestre / anno intero) ----------
-const TAB_ATTIVO = "px-5 py-2.5 rounded-xl font-bold text-sm transition-all text-white bg-brand-blue shadow-sm";
-const TAB_SPENTO = "px-5 py-2.5 rounded-xl font-bold text-sm text-slate-600 hover:text-brand-blue transition-all";
-
-function switchTab(tab) {
-    const mostraSemestre = (tab === 'semestre');
-
-    document.getElementById('tab-semestre-btn').className = mostraSemestre ? TAB_ATTIVO : TAB_SPENTO;
-    document.getElementById('tab-annuale-btn').className = mostraSemestre ? TAB_SPENTO : TAB_ATTIVO;
-
-    document.getElementById('content-semestre').classList.toggle('hidden', !mostraSemestre);
-    document.getElementById('content-annuale').classList.toggle('hidden', mostraSemestre);
+    document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
 }
 
+// ---------- TAB QUOTE (semestre / anno intero) ----------
+function switchTab(tab) {
+    const isSemestre = (tab === 'semestre');
+    const btnSemestre = document.getElementById('tab-semestre-btn');
+    const btnAnnuale = document.getElementById('tab-annuale-btn');
+
+    btnSemestre.classList.toggle('tab-btn-active', isSemestre);
+    btnSemestre.classList.toggle('tab-btn-inactive', !isSemestre);
+
+    btnAnnuale.classList.toggle('tab-btn-active', !isSemestre);
+    btnAnnuale.classList.toggle('tab-btn-inactive', isSemestre);
+
+    document.getElementById('content-semestre').classList.toggle('hidden', !isSemestre);
+    document.getElementById('content-annuale').classList.toggle('hidden', isSemestre);
+}
 
 // ---------- COPIA IBAN ----------
-// L'IBAN viene letto direttamente dalla pagina (elemento #iban-text),
-// così se lo cambi nell'HTML non devi toccare questo file.
 function copyIBAN() {
-    const iban = document.getElementById('iban-text').textContent.trim();
-
+    const ibanElem = document.getElementById('iban-text');
+    if (!ibanElem) return;
+    
+    const iban = ibanElem.textContent.trim();
     navigator.clipboard.writeText(iban)
         .then(() => {
             const label = document.getElementById('copy-text');
-            label.textContent = 'Copiato!';
-            setTimeout(() => { label.textContent = 'Copia IBAN'; }, 2500);
+            if (label) label.textContent = 'Copiato!';
+            setTimeout(() => { if (label) label.textContent = 'Copia IBAN'; }, 2500);
             showToast('IBAN copiato negli appunti!');
         })
         .catch(() => {
-            showToast('Copia non riuscita: seleziona e copia l\'IBAN a mano.');
+            showToast("Copia non riuscita: seleziona l'IBAN manualmente.");
         });
 }
-
 
 // ---------- NOTIFICA (TOAST) ----------
 function showToast(msg) {
     const toast = document.getElementById('toast');
-    document.getElementById('toast-message').textContent = msg;
+    const toastMsg = document.getElementById('toast-message');
+    if (!toast || !toastMsg) return;
+
+    toastMsg.textContent = msg;
     toast.classList.remove('translate-y-20', 'opacity-0');
 
     setTimeout(() => {
@@ -63,20 +64,20 @@ function showToast(msg) {
     }, 3000);
 }
 
-
 // ---------- CAROSELLO GALLERIA ----------
 const slidesContainer = document.getElementById('carousel-slides');
 const dots = document.querySelectorAll('.carousel-dot');
-const totalSlides = dots.length;   // un pallino per ogni foto
+const totalSlides = dots.length;
 let currentSlide = 0;
 
 function updateCarousel() {
+    if (!slidesContainer) return;
     slidesContainer.style.transform = `translateX(-${currentSlide * 100}%)`;
 
     dots.forEach((dot, i) => {
-        dot.className = (i === currentSlide)
-            ? "carousel-dot w-6 h-3 rounded-full bg-brand-yellow transition-all"
-            : "carousel-dot w-3 h-3 rounded-full bg-white/40 transition-all";
+        const isActive = (i === currentSlide);
+        dot.classList.toggle('carousel-dot-active', isActive);
+        dot.classList.toggle('carousel-dot-inactive', !isActive);
     });
 }
 
@@ -95,5 +96,7 @@ function goToSlide(index) {
     updateCarousel();
 }
 
-updateCarousel();                    // stato iniziale dei pallini
-setInterval(nextSlide, 7000);        // scorrimento automatico ogni 7 secondi
+if (slidesContainer && totalSlides > 0) {
+    updateCarousel();
+    setInterval(nextSlide, 7000);
+}

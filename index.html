@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ASD TENNISTAVOLO CORBETTA | Sito Ufficiale</title>
-    <!-- Tailwind CSS -->
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,35 +35,16 @@
             }
         }
     </script>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #1e293b;
-        }
-        .bg-yellow-gradient {
-            background: linear-gradient(135deg, #fef08a 0%, #facc15 100%);
-        }
-        .bg-blue-gradient {
-            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
-        }
-        .hero-pattern {
-            background-color: #0369a1;
-            background-image: radial-gradient(#38bdf8 0.75px, transparent 0.75px), radial-gradient(#38bdf8 0.75px, #0369a1 0.75px);
-            background-size: 30px 30px;
-            background-position: 0 0,15px 15px;
-        }
-        .card-shadow {
-            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
-        }
-    </style>
+
+    <!-- Foglio di stile personalizzato -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body class="antialiased selection:bg-brand-yellow selection:text-brand-navy">
 
     <!-- TOP ANNOUNCEMENT BAR -->
     <div class="bg-brand-yellow text-brand-navy text-xs sm:text-sm font-semibold py-2 px-4 text-center flex items-center justify-center gap-2 shadow-sm">
         <span class="inline-block w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>
-        <span>Prossimo Evento: <strong>Torneo Natalizio Interno</strong> il 15 Dicembre 2026! Non mancare!</span>
+        <span>Prossimo Evento: <strong>Torneo Natalizio Interno</strong> il 18 Dicembre 2026! Non mancare!</span>
     </div>
 
     <!-- NAVBAR -->
@@ -102,7 +83,7 @@
                 </div>
 
                 <!-- MOBILE MENU BUTTON -->
-                <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-600 hover:text-brand-blue hover:bg-slate-100 focus:outline-none">
+                <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-600 hover:text-brand-blue hover:bg-slate-100 focus:outline-none" aria-label="Apri menu">
                     <i class="fa-solid fa-bars text-2xl"></i>
                 </button>
             </div>
@@ -187,7 +168,7 @@
     <!-- SEZIONE ORARI & ATTIVITÀ -->
     <section id="orari" class="scroll-mt-24 py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-12">
-            <span class="text-brand-blue font-bold text-sm tracking-widest uppercase bg-brand-lightblue px-3 py-1 rounded-full">Programma Settimanale</span>
+            <span class="section-badge">Programma Settimanale</span>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Orari delle Attività & Iniziative</h2>
             <p class="text-slate-600 mt-2">I nostri appuntamenti settimanali in palestra per amatori ed agonisti.</p>
         </div>
@@ -195,37 +176,41 @@
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             
             <!-- VENERDÌ: GIOCO LIBERO -->
-            <div class="bg-white rounded-2xl p-6 border border-slate-200 card-shadow hover:border-brand-blue transition group relative overflow-hidden">
-                <div class="w-12 h-12 rounded-xl bg-sky-100 text-brand-blue flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-brand-blue group-hover:text-white transition">
-                    <i class="fa-solid fa-users"></i>
+            <div class="card-base group">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-sky-100 text-brand-blue flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-brand-blue group-hover:text-white transition">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-sky-600 bg-sky-50 px-2.5 py-1 rounded-md">Tutti i Soci</span>
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i>21:00 - 23:00</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Venerdì Sera: Gioco Libero</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Sessione aperta a tutti i tesserati per partite libere, divertimento, sfida tra soci ed allenamento amatoriale.
+                    </p>
                 </div>
-                <div class="flex items-center justify-between mb-2">
-                    <span class="text-xs font-bold uppercase tracking-wider text-sky-600 bg-sky-50 px-2.5 py-1 rounded-md">Tutti i Soci</span>
-                    <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i>21:00 - 23:00</span>
-                </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Venerdì Sera: Gioco Libero</h3>
-                <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                    Sessione aperta a tutti i tesserati per partite libere, divertimento, sfida tra soci ed allenamento amatoriale.
-                </p>
-                <div class="text-xs text-slate-500 italic bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                <div class="text-xs text-slate-500 italic bg-slate-50 p-2.5 rounded-lg border border-slate-100 mt-auto">
                     <i class="fa-solid fa-triangle-exclamation text-amber-500 mr-1"></i> Salvo imprevisti o concomitanze con gare ufficiali.
                 </div>
             </div>
 
             <!-- MARTEDÌ: AGONISTI E MAESTRO -->
-            <div class="bg-white rounded-2xl p-6 border border-slate-200 card-shadow hover:border-brand-blue transition group relative overflow-hidden">
-                <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-amber-500 group-hover:text-white transition">
-                    <i class="fa-solid fa-graduation-cap"></i>
+            <div class="card-base group">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-amber-500 group-hover:text-white transition">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md">Solo Agonisti</span>
+                        <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i>21:00 - 23:00</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Martedì Sera: Lezioni con Maestro</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Allenamento tecnico mirato per gli atleti agonisti. Lezioni tattiche, schemi di gioco e preparazione alle gare di campionato.
+                    </p>
                 </div>
-                <div class="flex items-center justify-between mb-2">
-                    <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md">Solo Agonisti</span>
-                    <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i>21:00 - 23:00</span>
-                </div>
-                <h3 class="text-xl font-bold text-slate-900 mb-2">Martedì Sera: Lezioni con Maestro</h3>
-                <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                    Allenamento tecnico mirato per gli atleti agonisti. Lezioni tattiche, schemi di gioco e preparazione alle gare di campionato.
-                </p>
-                <div class="text-xs text-slate-500 italic bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                <div class="text-xs text-slate-500 italic bg-slate-50 p-2.5 rounded-lg border border-slate-100 mt-auto">
                     <i class="fa-solid fa-circle-info text-brand-blue mr-1"></i> Riservato ai soci iscritti al percorso allenamenti agonismo.
                 </div>
             </div>
@@ -246,11 +231,11 @@
                 <div class="bg-white/10 backdrop-blur-md rounded-xl p-3 border border-white/20 flex items-center gap-3">
                     <div class="bg-brand-brightyellow text-brand-navy rounded-lg p-2 text-center min-w-[50px]">
                         <span class="block text-xs font-bold uppercase">DIC</span>
-                        <span class="block text-xl font-black">15</span>
+                        <span class="block text-xl font-black">18</span>
                     </div>
                     <div>
-                        <span class="block font-bold text-sm text-white">Martedì 15 Dicembre</span>
-                        <span class="block text-xs text-sky-200">Presso la Palestra Sociale Corbetta</span>
+                        <span class="block font-bold text-sm text-white">Venerdì 18 Dicembre</span>
+                        <span class="block text-xs text-sky-200">Presso la Palestra Oratorio di Corbetta</span>
                     </div>
                 </div>
             </div>
@@ -263,7 +248,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <div class="text-center max-w-3xl mx-auto mb-10">
-                <span class="text-brand-blue font-bold text-sm tracking-widest uppercase bg-brand-lightblue px-3 py-1 rounded-full">Trasparenza & Quote</span>
+                <span class="section-badge">Trasparenza & Quote</span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Costi di Tesseramento e Frequenza</h2>
                 <p class="text-slate-600 mt-2">Scegli la modalità più adatta alle tue esigenze: semestrale, annuale o tramite carnet ingressi.</p>
             </div>
@@ -271,10 +256,10 @@
             <!-- TABS SWITCHER -->
             <div class="flex justify-center mb-8">
                 <div class="bg-white p-1.5 rounded-2xl shadow-sm border border-slate-200 inline-flex">
-                    <button id="tab-semestre-btn" onclick="switchTab('semestre')" class="px-5 py-2.5 rounded-xl font-bold text-sm transition-all text-white bg-brand-blue shadow-sm">
+                    <button id="tab-semestre-btn" onclick="switchTab('semestre')" class="tab-btn tab-btn-active">
                         A) Primo Semestre 2027
                     </button>
-                    <button id="tab-annuale-btn" onclick="switchTab('annuale')" class="px-5 py-2.5 rounded-xl font-bold text-sm text-slate-600 hover:text-brand-blue transition-all">
+                    <button id="tab-annuale-btn" onclick="switchTab('annuale')" class="tab-btn tab-btn-inactive">
                         B) Anno Sociale Pieno 2027/2028
                     </button>
                 </div>
@@ -290,7 +275,7 @@
 
                 <div class="grid md:grid-cols-3 gap-6">
                     <!-- CARD 1 -->
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between hover:border-brand-blue transition">
+                    <div class="card-base">
                         <div>
                             <div class="text-xs font-bold text-sky-600 uppercase tracking-wider mb-1">Gioco Libero</div>
                             <h3 class="text-xl font-extrabold text-slate-900 mb-2">Soci Venerdì</h3>
@@ -313,7 +298,7 @@
                     </div>
 
                     <!-- CARD 2 (POPULAR) -->
-                    <div class="bg-white rounded-2xl p-6 border-2 border-brand-yellow shadow-md flex flex-col justify-between relative">
+                    <div class="card-base border-2 border-brand-yellow relative">
                         <div class="absolute -top-3 right-6 bg-brand-yellow text-brand-navy font-bold text-[10px] uppercase px-2.5 py-0.5 rounded-full">
                             Consigliato Agonisti
                         </div>
@@ -339,7 +324,7 @@
                     </div>
 
                     <!-- CARD 3 -->
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between hover:border-brand-blue transition">
+                    <div class="card-base">
                         <div>
                             <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Flessibile</div>
                             <h3 class="text-xl font-extrabold text-slate-900 mb-2">Opzione Carnet</h3>
@@ -373,7 +358,7 @@
 
                 <div class="grid md:grid-cols-3 gap-6">
                     <!-- CARD 1 -->
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between hover:border-brand-blue transition">
+                    <div class="card-base">
                         <div>
                             <div class="text-xs font-bold text-sky-600 uppercase tracking-wider mb-1">Gioco Libero Annuale</div>
                             <h3 class="text-xl font-extrabold text-slate-900 mb-2">Soci Venerdì</h3>
@@ -396,7 +381,7 @@
                     </div>
 
                     <!-- CARD 2 -->
-                    <div class="bg-white rounded-2xl p-6 border-2 border-brand-blue shadow-md flex flex-col justify-between relative">
+                    <div class="card-base border-2 border-brand-blue relative">
                         <div class="absolute -top-3 right-6 bg-brand-blue text-white font-bold text-[10px] uppercase px-2.5 py-0.5 rounded-full">
                             Percorso Agonistico
                         </div>
@@ -426,7 +411,7 @@
                     </div>
 
                     <!-- CARD 3 -->
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between hover:border-brand-blue transition">
+                    <div class="card-base">
                         <div>
                             <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Carnet Annuale</div>
                             <h3 class="text-xl font-extrabold text-slate-900 mb-2">Opzione Carnet</h3>
@@ -484,7 +469,7 @@
     <!-- SEZIONE MODULISTICA & DOWNLOAD -->
     <section id="modulistica" class="scroll-mt-24 py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-12">
-            <span class="text-brand-blue font-bold text-sm tracking-widest uppercase bg-brand-lightblue px-3 py-1 rounded-full">Documentazione</span>
+            <span class="section-badge">Documentazione</span>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Modulistica & Documenti</h2>
             <p class="text-slate-600 mt-2">Di seguito trovi:
                 <br> - il modulo da compilare e presentare per l'iscrizione alla nostra società
@@ -496,7 +481,7 @@
         <div class="grid md:grid-cols-3 gap-6">
             
             <!-- DOC 1 -->
-            <div class="bg-white rounded-2xl p-6 border border-slate-200 card-shadow flex flex-col justify-between hover:border-brand-blue transition group">
+            <div class="card-base group">
                 <div>
                     <div class="w-12 h-12 rounded-xl bg-red-50 text-red-500 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
                         <i class="fa-solid fa-file-pdf"></i>
@@ -504,16 +489,16 @@
                     <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Modulo Ufficiale</span>
                     <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Modulo Iscrizione Socio</h3>
                     <p class="text-slate-500 text-sm leading-relaxed mb-4">
-                        Modulo per iscrizione alla nostra società sportiva .
+                        Modulo per iscrizione alla nostra società sportiva.
                     </p>
                 </div>
-                    <a href="static/Modulo_Iscrizione.pdf" download="Modulo_Iscrizione.pdf" class="w-full bg-slate-100 hover:bg-brand-blue hover:text-white text-slate-700 font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 text-sm">
-                        <i class="fa-solid fa-download"></i> Modulo di Iscrizione (PDF)
-                    </a>
-                </div>
+                <a href="static/Modulo_Iscrizione.pdf" download="Modulo_Iscrizione.pdf" class="btn-download">
+                    <i class="fa-solid fa-download"></i> Modulo di Iscrizione (PDF)
+                </a>
+            </div>
 
             <!-- DOC 2-3 -->
-            <div class="bg-white rounded-2xl p-6 border border-slate-200 card-shadow flex flex-col justify-between hover:border-brand-blue transition group">
+            <div class="card-base group">
                 <div>
                     <div class="w-12 h-12 rounded-xl bg-red-50 text-red-500 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
                         <i class="fa-solid fa-file-medical"></i>
@@ -525,17 +510,17 @@
                     </p>
                 </div>
                 <div class="space-y-2">
-                    <a href="static/CM_Ago.pdf" download="Certificato_Medico_Agonistico.pdf" class="w-full bg-slate-100 hover:bg-brand-blue hover:text-white text-slate-700 font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 text-sm">
+                    <a href="static/CM_Ago.pdf" download="Certificato_Medico_Agonistico.pdf" class="btn-download">
                         <i class="fa-solid fa-download"></i> Certificato Medico Agonistico (PDF)
                     </a>
-                    <a href="static/CM_NonAgo.pdf" download="Certificato_Medico_NON_Agonistico.pdf" class="w-full bg-slate-100 hover:bg-brand-blue hover:text-white text-slate-700 font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 text-sm">
+                    <a href="static/CM_NonAgo.pdf" download="Certificato_Medico_NON_Agonistico.pdf" class="btn-download">
                         <i class="fa-solid fa-download"></i> Certificato Medico NON Agonistico (PDF)
                     </a>
                 </div>
             </div>
 
             <!-- DOC 4 -->
-            <div class="bg-white rounded-2xl p-6 border border-slate-200 card-shadow flex flex-col justify-between hover:border-brand-blue transition group">
+            <div class="card-base group">
                 <div>
                     <div class="w-12 h-12 rounded-xl bg-red-50 text-red-500 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
                         <i class="fa-solid fa-shield-halved"></i>
@@ -546,7 +531,7 @@
                         Informativa sul trattamento dei dati personali (GDPR) e Statuto della ASD.
                     </p>
                 </div>
-                <a href="static/Statuto.pdf" download="Statuto.pdf" class="w-full bg-slate-100 hover:bg-brand-blue hover:text-white text-slate-700 font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 text-sm">
+                <a href="static/Statuto.pdf" download="Statuto.pdf" class="btn-download">
                     <i class="fa-solid fa-download"></i> Statuto Societario (PDF)
                 </a>
             </div>
@@ -564,10 +549,10 @@
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">Momenti e Attività in Palestra</h2>
                 </div>
                 <div class="flex items-center gap-2 mt-4 md:mt-0">
-                    <button onclick="prevSlide()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-blue text-white flex items-center justify-center transition border border-white/20">
+                    <button onclick="prevSlide()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-blue text-white flex items-center justify-center transition border border-white/20" aria-label="Foto precedente">
                         <i class="fa-solid fa-chevron-left"></i>
                     </button>
-                    <button onclick="nextSlide()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-blue text-white flex items-center justify-center transition border border-white/20">
+                    <button onclick="nextSlide()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-blue text-white flex items-center justify-center transition border border-white/20" aria-label="Prossima foto">
                         <i class="fa-solid fa-chevron-right"></i>
                     </button>
                 </div>
@@ -621,10 +606,10 @@
 
                 <!-- CAROUSEL INDICATORS -->
                 <div class="absolute bottom-4 right-6 flex space-x-2">
-                    <button onclick="goToSlide(0)" class="carousel-dot w-3 h-3 rounded-full bg-white transition-all"></button>
-                    <button onclick="goToSlide(1)" class="carousel-dot w-3 h-3 rounded-full bg-white/40 transition-all"></button>
-                    <button onclick="goToSlide(2)" class="carousel-dot w-3 h-3 rounded-full bg-white/40 transition-all"></button>
-                    <button onclick="goToSlide(3)" class="carousel-dot w-3 h-3 rounded-full bg-white/40 transition-all"></button>
+                    <button onclick="goToSlide(0)" class="carousel-dot carousel-dot-active" aria-label="Slide 1"></button>
+                    <button onclick="goToSlide(1)" class="carousel-dot carousel-dot-inactive" aria-label="Slide 2"></button>
+                    <button onclick="goToSlide(2)" class="carousel-dot carousel-dot-inactive" aria-label="Slide 3"></button>
+                    <button onclick="goToSlide(3)" class="carousel-dot carousel-dot-inactive" aria-label="Slide 4"></button>
                 </div>
             </div>
 
@@ -636,17 +621,17 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-brand-blue font-bold text-sm tracking-widest uppercase bg-brand-lightblue px-3 py-1 rounded-full">Sostenitori</span>
+                <span class="section-badge">Sostenitori</span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">I Nostri Sponsor Ufficiali</h2>
                 <p class="text-slate-600 mt-2">Un sentito ringraziamento alle realtà del territorio che sostengono la nostra attività sportiva.</p>
             </div>
 
-            <!-- SPONSOR GRID / CAROUSEL -->
+            <!-- SPONSOR GRID -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
                 
                 <!-- SPONSOR 1: CARROZZERIA COLOMBO -->
-                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col items-center justify-center text-center hover:shadow-md transition hover:-translate-y-1 group">
-                    <div class="w-full h-32 flex items-center justify-center p-2 mb-3 bg-white rounded-xl border border-slate-100 overflow-hidden">
+                <div class="sponsor-card group">
+                    <div class="sponsor-logo-wrap">
                         <img src="img/Logo1.png" alt="Carrozzeria Colombo dal 1946" class="max-h-full max-w-full object-contain">
                     </div>
                     <h3 class="font-bold text-slate-900 text-sm">Carrozzeria Colombo</h3>
@@ -654,8 +639,8 @@
                 </div>
 
                 <!-- SPONSOR 2: MALECO -->
-                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col items-center justify-center text-center hover:shadow-md transition hover:-translate-y-1 group">
-                    <div class="w-full h-32 flex items-center justify-center p-2 mb-3 bg-white rounded-xl border border-slate-100 overflow-hidden">
+                <div class="sponsor-card group">
+                    <div class="sponsor-logo-wrap">
                         <img src="img/Logo2.png" alt="MALECO" class="max-h-full max-w-full object-contain">
                     </div>
                     <h3 class="font-bold text-slate-900 text-sm">MALECO</h3>
@@ -663,8 +648,8 @@
                 </div>
 
                 <!-- SPONSOR 3: MAPE COSTRUZIONI EDILI SRL -->
-                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col items-center justify-center text-center hover:shadow-md transition hover:-translate-y-1 group">
-                    <div class="w-full h-32 flex items-center justify-center p-2 mb-3 bg-white rounded-xl border border-slate-100 overflow-hidden">
+                <div class="sponsor-card group">
+                    <div class="sponsor-logo-wrap">
                         <img src="img/Logo3.png" alt="MAPE Costruzioni Edili Srl" class="max-h-full max-w-full object-contain">
                     </div>
                     <h3 class="font-bold text-slate-900 text-sm">MAPE Costruzioni Edili Srl</h3>
@@ -672,8 +657,8 @@
                 </div>
 
                 <!-- SPONSOR 4: STUDIO BIANCHI SANASI -->
-                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col items-center justify-center text-center hover:shadow-md transition hover:-translate-y-1 group">
-                    <div class="w-full h-32 flex items-center justify-center p-2 mb-3 bg-white rounded-xl border border-slate-100 overflow-hidden">
+                <div class="sponsor-card group">
+                    <div class="sponsor-logo-wrap">
                         <img src="img/Logo4.png" onerror="this.onerror=null; this.src='img/Logo4.jpg';" alt="Studio Bianchi Sanasi Dottori Commercialisti Revisori Legali" class="max-h-full max-w-full object-contain">
                     </div>
                     <h3 class="font-bold text-slate-900 text-sm">Studio Bianchi Sanasi</h3>
@@ -703,7 +688,7 @@
                 
                 <div class="lg:col-span-5 space-y-6">
                     <div>
-                        <span class="text-brand-blue font-bold text-sm tracking-widest uppercase bg-brand-lightblue px-3 py-1 rounded-full">Contatti</span>
+                        <span class="section-badge">Contatti</span>
                         <h2 class="text-3xl font-extrabold text-slate-900 mt-3">Vieni a Trovarci</h2>
                         <p class="text-slate-600 text-sm mt-2">Ti aspettiamo in palestra nelle serate di apertura per conoscerci e fare qualche scambio di prova!</p>
                     </div>

@@ -35,7 +35,6 @@
             }
         }
     </script>
-
     <!-- Foglio di stile personalizzato -->
     <link rel="stylesheet" href="style.css">
 </head>
@@ -44,7 +43,7 @@
     <!-- TOP ANNOUNCEMENT BAR -->
     <div class="bg-brand-yellow text-brand-navy text-xs sm:text-sm font-semibold py-2 px-4 text-center flex items-center justify-center gap-2 shadow-sm">
         <span class="inline-block w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>
-        <span>Prossimo Evento: <strong>Torneo Natalizio Interno</strong> il 18 Dicembre 2026! Non mancare!</span>
+        <span>Prossimo Evento: <strong>Torneo Natalizio Interno</strong> il 15 Dicembre 2026! Non mancare!</span>
     </div>
 
     <!-- NAVBAR -->
@@ -231,11 +230,11 @@
                 <div class="bg-white/10 backdrop-blur-md rounded-xl p-3 border border-white/20 flex items-center gap-3">
                     <div class="bg-brand-brightyellow text-brand-navy rounded-lg p-2 text-center min-w-[50px]">
                         <span class="block text-xs font-bold uppercase">DIC</span>
-                        <span class="block text-xl font-black">18</span>
+                        <span class="block text-xl font-black">15</span>
                     </div>
                     <div>
-                        <span class="block font-bold text-sm text-white">Venerdì 18 Dicembre</span>
-                        <span class="block text-xs text-sky-200">Presso la Palestra Oratorio di Corbetta</span>
+                        <span class="block font-bold text-sm text-white">Martedì 15 Dicembre</span>
+                        <span class="block text-xs text-sky-200">Presso la Palestra Sociale Corbetta</span>
                     </div>
                 </div>
             </div>
@@ -243,193 +242,191 @@
         </div>
     </section>
 
-    <!-- SEZIONE COSTI & COORDINATE PAGAMENTI -->
+        <!-- SEZIONE COSTI & COORDINATE PAGAMENTI -->
     <section id="quote" class="scroll-mt-24 py-16 lg:py-24 bg-slate-100/70 border-y border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <div class="text-center max-w-3xl mx-auto mb-10">
                 <span class="section-badge">Trasparenza & Quote</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Costi di Tesseramento e Frequenza</h2>
-                <p class="text-slate-600 mt-2">Scegli la modalità più adatta alle tue esigenze: semestrale, annuale o tramite carnet ingressi.</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Servizi & Listino Prezzi 2027</h2>
+                <p class="text-slate-600 mt-2">Scegli la modalità più adatta alle tue esigenze: semestrale (primi 6 mesi), annuale (settembre – giugno) o con tessera ingressi.</p>
+                <div class="mt-4 inline-flex items-center gap-2 bg-white px-4 py-2 rounded-xl border border-slate-200 shadow-sm text-sm text-slate-700">
+                    <i class="fa-solid fa-id-card text-brand-blue"></i>
+                    <span>Quota associativa annuale base: <strong>€ 30,00</strong></span>
+                </div>
             </div>
 
             <!-- TABS SWITCHER -->
             <div class="flex justify-center mb-8">
                 <div class="bg-white p-1.5 rounded-2xl shadow-sm border border-slate-200 inline-flex">
                     <button id="tab-semestre-btn" onclick="switchTab('semestre')" class="tab-btn tab-btn-active">
-                        A) Primo Semestre 2027
+                        A) Primi 6 Mesi 2027
                     </button>
                     <button id="tab-annuale-btn" onclick="switchTab('annuale')" class="tab-btn tab-btn-inactive">
-                        B) Anno Sociale Pieno 2027/2028
+                        B) Annuale (Settembre – Giugno)
                     </button>
                 </div>
             </div>
 
-            <!-- CONTENT: PRIMO SEMESTRE 2027 -->
+            <!-- CONTENT: PRIMI 6 MESI 2027 -->
             <div id="content-semestre" class="space-y-6">
                 <div class="text-center mb-4">
                     <span class="inline-block bg-sky-100 text-brand-darkblue font-semibold text-xs px-3 py-1 rounded-full">
-                        <i class="fa-regular fa-calendar-days mr-1"></i> Periodo dal 01/01/2027 al 30/06/2027
+                        <i class="fa-regular fa-calendar-days mr-1"></i> Periodo primi 6 mesi 2027 (Gennaio – Giugno)
                     </span>
                 </div>
 
                 <div class="grid md:grid-cols-3 gap-6">
-                    <!-- CARD 1 -->
+                    <!-- CARD 1: VENERDÌ SEMESTRE -->
                     <div class="card-base">
                         <div>
                             <div class="text-xs font-bold text-sky-600 uppercase tracking-wider mb-1">Gioco Libero</div>
                             <h3 class="text-xl font-extrabold text-slate-900 mb-2">Soci Venerdì</h3>
-                            <p class="text-slate-500 text-sm mb-4">Accesso per il gioco libero di tutti i venerdì sera.</p>
+                            <p class="text-slate-500 text-sm mb-4">Accesso per il gioco libero di tutti i venerdì sera nei primi 6 mesi.</p>
                             <div class="space-y-2 border-t border-slate-100 pt-3 text-sm text-slate-700">
-                                <div class="flex justify-between">
-                                    <span>Quota associativa:</span>
-                                    <span class="font-semibold">€ 15,00</span>
+                                <div class="flex justify-between items-center text-xs text-emerald-600 font-semibold bg-emerald-50 px-2.5 py-1.5 rounded-lg">
+                                    <span><i class="fa-solid fa-circle-check mr-1"></i> Quota associativa:</span>
+                                    <span>Inclusa</span>
                                 </div>
-                                <div class="flex justify-between">
-                                    <span>Quota frequenza:</span>
-                                    <span class="font-semibold">€ 110,00</span>
+                                <div class="flex justify-between pt-1">
+                                    <span>Frequenza venerdì:</span>
+                                    <span class="font-semibold">Compresa</span>
                                 </div>
                             </div>
                         </div>
                         <div class="mt-6 border-t border-dashed border-slate-200 pt-4 flex items-baseline justify-between">
-                            <span class="text-sm font-bold text-slate-500">Totale Semestre</span>
-                            <span class="text-2xl font-black text-brand-blue">€ 125,00</span>
+                            <span class="text-sm font-bold text-slate-500">Totale 6 Mesi</span>
+                            <span class="text-2xl font-black text-brand-blue">€ 120,00</span>
                         </div>
                     </div>
 
-                    <!-- CARD 2 (POPULAR) -->
+                    <!-- CARD 2: VENERDÌ + MARTEDÌ SEMESTRE (CONSIGLIATO) -->
                     <div class="card-base border-2 border-brand-yellow relative">
                         <div class="absolute -top-3 right-6 bg-brand-yellow text-brand-navy font-bold text-[10px] uppercase px-2.5 py-0.5 rounded-full">
-                            Consigliato Agonisti
+                            Allenamento Completo
                         </div>
                         <div>
-                            <div class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-1">Allenamento Completo</div>
-                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Soci Martedì + Venerdì</h3>
-                            <p class="text-slate-500 text-sm mb-4">Accesso venerdì + lezioni del martedì con maestro.</p>
+                            <div class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-1">Gioco + Allenamenti</div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Venerdì + Martedì</h3>
+                            <p class="text-slate-500 text-sm mb-4">Accesso venerdì (gioco libero) e martedì (allenamenti) per i primi 6 mesi.</p>
                             <div class="space-y-2 border-t border-slate-100 pt-3 text-sm text-slate-700">
-                                <div class="flex justify-between">
-                                    <span>Quota associativa:</span>
-                                    <span class="font-semibold">€ 15,00</span>
+                                <div class="flex justify-between items-center text-xs text-emerald-600 font-semibold bg-emerald-50 px-2.5 py-1.5 rounded-lg">
+                                    <span><i class="fa-solid fa-circle-check mr-1"></i> Quota associativa:</span>
+                                    <span>Inclusa</span>
                                 </div>
-                                <div class="flex justify-between">
-                                    <span>Quota frequenza + corsi:</span>
-                                    <span class="font-semibold">€ 120,00</span>
+                                <div class="flex justify-between pt-1">
+                                    <span>Martedì + Venerdì:</span>
+                                    <span class="font-semibold">Compresi</span>
                                 </div>
                             </div>
                         </div>
                         <div class="mt-6 border-t border-dashed border-slate-200 pt-4 flex items-baseline justify-between">
-                            <span class="text-sm font-bold text-slate-500">Totale Semestre</span>
-                            <span class="text-2xl font-black text-brand-blue">€ 135,00</span>
+                            <span class="text-sm font-bold text-slate-500">Totale 6 Mesi</span>
+                            <span class="text-2xl font-black text-brand-blue">€ 150,00</span>
                         </div>
                     </div>
 
-                    <!-- CARD 3 -->
+                    <!-- CARD 3: TESSERA 10+1 INGRESSI -->
                     <div class="card-base">
                         <div>
-                            <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Flessibile</div>
-                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Opzione Carnet</h3>
-                            <p class="text-slate-500 text-sm mb-4">Per chi desidera frequentare saltuariamente.</p>
+                            <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Flessibile ad Ingressi</div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Tessera 10+1 Ingressi</h3>
+                            <p class="text-slate-500 text-sm mb-4">Valida per il gioco libero del venerdì sera.</p>
                             <div class="space-y-2 border-t border-slate-100 pt-3 text-sm text-slate-700">
                                 <div class="flex justify-between">
-                                    <span>Quota associativa:</span>
-                                    <span class="font-semibold">€ 15,00</span>
+                                    <span>Formula ingressi:</span>
+                                    <span class="font-semibold">10 + 1 omaggio</span>
                                 </div>
-                                <div class="flex justify-between">
-                                    <span>Carnet ingressi:</span>
-                                    <span class="font-semibold">€ 50,00</span>
+                                <div class="text-xs text-amber-700 bg-amber-50 p-2 rounded-lg border border-amber-100">
+                                    <i class="fa-solid fa-circle-info mr-1"></i> Richiede di aver già versato la quota associativa di € 30.
                                 </div>
                             </div>
                         </div>
                         <div class="mt-6 border-t border-dashed border-slate-200 pt-4 flex items-baseline justify-between">
-                            <span class="text-sm font-bold text-slate-500">Totale Iniziale</span>
-                            <span class="text-2xl font-black text-brand-blue">€ 65,00</span>
+                            <span class="text-sm font-bold text-slate-500">Costo Tessera</span>
+                            <span class="text-2xl font-black text-brand-blue">€ 70,00</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- CONTENT: ANNO SOCIALE PIENO 2027/2028 -->
+            <!-- CONTENT: ANNO SOCIALE PIENO (SETTEMBRE – GIUGNO) -->
             <div id="content-annuale" class="hidden space-y-6">
                 <div class="text-center mb-4">
                     <span class="inline-block bg-amber-100 text-amber-800 font-semibold text-xs px-3 py-1 rounded-full">
-                        <i class="fa-regular fa-calendar-check mr-1"></i> Periodo dal 01/07/2027 al 30/06/2028
+                        <i class="fa-regular fa-calendar-check mr-1"></i> Periodo annuale intero (Settembre – Giugno)
                     </span>
                 </div>
 
                 <div class="grid md:grid-cols-3 gap-6">
-                    <!-- CARD 1 -->
+                    <!-- CARD 1: VENERDÌ ANNUALE -->
                     <div class="card-base">
                         <div>
                             <div class="text-xs font-bold text-sky-600 uppercase tracking-wider mb-1">Gioco Libero Annuale</div>
                             <h3 class="text-xl font-extrabold text-slate-900 mb-2">Soci Venerdì</h3>
-                            <p class="text-slate-500 text-sm mb-4">Frequenza del venerdì sera per tutta la stagione.</p>
+                            <p class="text-slate-500 text-sm mb-4">Frequenza del venerdì sera per l'intera stagione sportiva.</p>
                             <div class="space-y-2 border-t border-slate-100 pt-3 text-sm text-slate-700">
-                                <div class="flex justify-between">
-                                    <span>Quota associativa annuale:</span>
-                                    <span class="font-semibold">€ 30,00</span>
+                                <div class="flex justify-between items-center text-xs text-emerald-600 font-semibold bg-emerald-50 px-2.5 py-1.5 rounded-lg">
+                                    <span><i class="fa-solid fa-circle-check mr-1"></i> Quota associativa:</span>
+                                    <span>Inclusa</span>
                                 </div>
-                                <div class="flex justify-between">
-                                    <span>Quota frequenza:</span>
-                                    <span class="font-semibold">€ 190,00</span>
+                                <div class="flex justify-between pt-1">
+                                    <span>Frequenza stagionale:</span>
+                                    <span class="font-semibold">Compresa</span>
                                 </div>
                             </div>
                         </div>
                         <div class="mt-6 border-t border-dashed border-slate-200 pt-4 flex items-baseline justify-between">
                             <span class="text-sm font-bold text-slate-500">Totale Annuale</span>
-                            <span class="text-2xl font-black text-brand-blue">€ 220,00</span>
+                            <span class="text-2xl font-black text-brand-blue">€ 240,00</span>
                         </div>
                     </div>
 
-                    <!-- CARD 2 -->
+                    <!-- CARD 2: VENERDÌ + MARTEDÌ ANNUALE -->
                     <div class="card-base border-2 border-brand-blue relative">
                         <div class="absolute -top-3 right-6 bg-brand-blue text-white font-bold text-[10px] uppercase px-2.5 py-0.5 rounded-full">
-                            Percorso Agonistico
+                            Stagione Completa
                         </div>
                         <div>
-                            <div class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-1">Agonismo Completo</div>
-                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Soci Martedì (+ Maestro)</h3>
-                            <p class="text-slate-500 text-sm mb-4">Include venerdì + martedì con maestro ed attività agonistica.</p>
+                            <div class="text-xs font-bold text-amber-600 uppercase tracking-wider mb-1">Percorso Completo</div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Venerdì + Martedì</h3>
+                            <p class="text-slate-500 text-sm mb-4">Accesso completo al venerdì (gioco libero) e al martedì (allenamenti con maestro).</p>
                             <div class="space-y-2 border-t border-slate-100 pt-3 text-sm text-slate-700">
-                                <div class="flex justify-between">
-                                    <span>Quota associativa annuale:</span>
-                                    <span class="font-semibold">€ 30,00</span>
+                                <div class="flex justify-between items-center text-xs text-emerald-600 font-semibold bg-emerald-50 px-2.5 py-1.5 rounded-lg">
+                                    <span><i class="fa-solid fa-circle-check mr-1"></i> Quota associativa:</span>
+                                    <span>Inclusa</span>
                                 </div>
-                                <div class="flex justify-between">
-                                    <span>Allenamenti & Maestro:</span>
-                                    <span class="font-semibold">€ 210,00</span>
-                                </div>
-                                <div class="flex justify-between text-xs text-slate-500 italic">
-                                    <span>+ Quota tesseramento agonista:</span>
-                                    <span>Da saldare individualmente</span>
+                                <div class="flex justify-between pt-1">
+                                    <span>Martedì + Venerdì:</span>
+                                    <span class="font-semibold">Compresi</span>
                                 </div>
                             </div>
                         </div>
                         <div class="mt-6 border-t border-dashed border-slate-200 pt-4 flex items-baseline justify-between">
-                            <span class="text-sm font-bold text-slate-500">Base Annuale</span>
-                            <span class="text-2xl font-black text-brand-blue">€ 240,00 <span class="text-xs text-slate-400 font-normal">+ tess.</span></span>
+                            <span class="text-sm font-bold text-slate-500">Totale Annuale</span>
+                            <span class="text-2xl font-black text-brand-blue">€ 300,00</span>
                         </div>
                     </div>
 
-                    <!-- CARD 3 -->
+                    <!-- CARD 3: TESSERA INGRESSI (PROMEMORIA ANCHE SULL'ANNUALE) -->
                     <div class="card-base">
                         <div>
-                            <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Carnet Annuale</div>
-                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Opzione Carnet</h3>
-                            <p class="text-slate-500 text-sm mb-4">Soluzione ad ingressi per l'anno 2027/2028.</p>
+                            <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Flessibile ad Ingressi</div>
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">Tessera 10+1 Ingressi</h3>
+                            <p class="text-slate-500 text-sm mb-4">Soluzione a consumo senza vincolo di abbonamento annuale.</p>
                             <div class="space-y-2 border-t border-slate-100 pt-3 text-sm text-slate-700">
                                 <div class="flex justify-between">
-                                    <span>Quota associativa annuale:</span>
-                                    <span class="font-semibold">€ 30,00</span>
+                                    <span>Formula ingressi:</span>
+                                    <span class="font-semibold">10 + 1 omaggio</span>
                                 </div>
-                                <div class="flex justify-between">
-                                    <span>Carnet ingressi:</span>
-                                    <span class="font-semibold">€ 50,00</span>
+                                <div class="text-xs text-amber-700 bg-amber-50 p-2 rounded-lg border border-amber-100">
+                                    <i class="fa-solid fa-circle-info mr-1"></i> Richiede di aver già versato la quota associativa di € 30.
                                 </div>
                             </div>
                         </div>
                         <div class="mt-6 border-t border-dashed border-slate-200 pt-4 flex items-baseline justify-between">
-                            <span class="text-sm font-bold text-slate-500">Totale Iniziale</span>
-                            <span class="text-2xl font-black text-brand-blue">€ 80,00</span>
+                            <span class="text-sm font-bold text-slate-500">Costo Tessera</span>
+                            <span class="text-2xl font-black text-brand-blue">€ 70,00</span>
                         </div>
                     </div>
                 </div>
